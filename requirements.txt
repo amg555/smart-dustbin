@@ -1,0 +1,17 @@
+# Core ML & CV
+opencv-python
+Pillow
+numpy
+ultralytics
+inference-sdk
+
+# Hardware Interfacing
+RPi.GPIO
+adafruit-circuitpython-servokit
+board
+busio
+
+# System
+smtplib
+datetime
+tkinter
