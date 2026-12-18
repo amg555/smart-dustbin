@@ -8,7 +8,7 @@ A final year B.Tech project that revolutionizes waste management using Artificia
 
 ## 📖 Project Overview
 
-Conventional waste management often fails due to improper segregation. This project provides an automated solution that ensures 100% accurate segregation at the source. Using **Computer Vision**, the bin identifies the material of the waste item and uses a **Servo-controlled mechanical guide** to direct the object into the appropriate bin.
+Conventional waste management often fails due to improper segregation. This project provides an automated solution that ensures 75% accurate segregation at the source. Using **Computer Vision**, the bin identifies the material of the waste item and uses a **Servo-controlled mechanical guide** to direct the object into the appropriate bin.
 
 The system is optimized for **Edge Computing**, ensuring low latency and high reliability even without constant cloud connectivity (except for the optional Roboflow API fallback).
 
@@ -16,7 +16,7 @@ The system is optimized for **Edge Computing**, ensuring low latency and high re
 
 - **Real-Time Waste Classification:** Uses a custom YOLOv11 model to detect and classify objects.
 - **High-Performance Metrics:**
-  - **95% Accuracy** across 4 waste categories.
+  - **75% Accuracy** across 4 waste categories.
   - **<2 seconds** recognition and sorting time.
 - **Automatic Sorting System:** Dual-axis servo motor mechanism for precise sorting.
 - **Smart Monitoring:**
@@ -98,8 +98,7 @@ python main40.py
 - **Buzzer:** GPIO 14
 - **LEDs:** GPIO 4 (Paper), 26 (Metal), 21 (Plastic), 15 (Glass)
 
-## 🤝 Contribution
-This was a team academic project. Feel free to fork and suggest improvements!
 
-**Author:** [Amal George](https://amalgeorge.vercel.app/)
+
+**Author:** [Amal George](https://amalgeorge.pages.dev/)
 **,
